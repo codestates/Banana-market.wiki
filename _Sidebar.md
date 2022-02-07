@@ -1,4 +1,4 @@
-- [홈]()
+- [홈](https://github.com/codestates/im35project08/wiki)
 
 - 팀
 
