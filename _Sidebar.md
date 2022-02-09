@@ -14,7 +14,6 @@
   - [Final App View](https://github.com/codestates/im35project08/wiki/Final-App-View)
   - [API Documents](https://github.com/codestates/im35project08/wiki/API-Documents)
   - [Flow Chart](https://github.com/codestates/im35project08/wiki/FlowChart)
-  - [Folder Structure](https://github.com/codestates/im35project08/wiki/Folder-Structure)
 
 - 기술 레퍼런스
   - [Stack](https://github.com/codestates/im35project08/wiki/Stack)
