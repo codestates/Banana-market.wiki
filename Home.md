@@ -1,6 +1,7 @@
 # 프로젝트 소개:
 
 ## LOGO
+![](https://media.discordapp.net/attachments/932979492937420820/941171341141344296/logo_.png)
 
 ‘바’로 만나서
 
