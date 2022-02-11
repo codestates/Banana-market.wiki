@@ -1,5 +1,5 @@
 ## API Documents
-링크 => [API Documents](https://yeongyangje.gitbook.io/banana-market-api-docs/)
+링크: [API Documents](https://yeongyangje.gitbook.io/banana-market-api-docs/)
 
 * **Authorization**
 
