@@ -8,12 +8,13 @@
 - 기획
 
   - [Requirements](https://github.com/codestates/im35project08/wiki/Requirements)
-  - [DB Schema](https://github.com/codestates/im35project08/wiki/DB-Schema)
+  - [Flow Chart](https://github.com/codestates/im35project08/wiki/FlowChart)
   - [Wireframe](https://github.com/codestates/im35project08/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/im35project08/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/im35project08/wiki/Final-App-View)
+  - [DB Schema](https://github.com/codestates/im35project08/wiki/DB-Schema)
   - [API Documents](https://github.com/codestates/im35project08/wiki/API-Documents)
-  - [Flow Chart](https://github.com/codestates/im35project08/wiki/FlowChart)
+  - [Final App View](https://github.com/codestates/im35project08/wiki/Final-App-View)
+  
 
 - 기술 레퍼런스
   - [Stack](https://github.com/codestates/im35project08/wiki/Stack)
