@@ -1,1 +1,1 @@
-## [Wireframe]()![](https://cdn.discordapp.com/attachments/932979492937420820/941604577587908618/workflow.png)
+## [Wireframe]()![](https://discord.com/channels/931407161928597534/932979492937420820/941610898475347998)
