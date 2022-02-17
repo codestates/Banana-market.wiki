@@ -1,6 +1,6 @@
 ### Stack
 ![Stack](https://cdn.discordapp.com/attachments/932979492937420820/941622684389896222/stack201.png)
-# STACKS
+ <br />
 front-end <br />
 ![js](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=JavaScript&logoColor=black) 
 ![css](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=CSS3&logoColor=black) 
