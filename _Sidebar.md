@@ -19,4 +19,3 @@
 - 기술 레퍼런스
   - [Stack](https://github.com/codestates/im35project08/wiki/Stack)
 
-- SideBar Guide Reference
