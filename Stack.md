@@ -12,7 +12,6 @@ front-end <br />
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=black) 
 ![StyledComponents](https://img.shields.io/badge/StyledComponents-DB7093?style=flat-square&logo=StyledComponents&logoColor=black) 
 <br />
-bootstrap
 <br />
 
 back-end <br />
@@ -50,4 +49,4 @@ community   <br />
 Gitbook, Figma, dbdiagram, notion
 
 ### Architecture diagram 
-![Architecture diagram](https://media.discordapp.net/attachments/932979492937420820/942083481708671016/unknown.png?width=728&height=432)
+![Architecture diagram](https://media.discordapp.net/attachments/932979492937420820/949730707448664195/unknown.png?width=857&height=508)
