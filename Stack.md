@@ -24,6 +24,7 @@
 <br />
 <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=Socket.io&logoColor=white">
 <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white">
+ Node mailer
 
 **dev-ops** <br />
 ![aws](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=AmazonAWS&logoColor=FF9900) 
@@ -34,7 +35,7 @@
 ![CouldFront](https://img.shields.io/badge/CouldFront-48D1CC?style=flat-square&logo=AmazonCouldFront&logoColor=black) 
 ![Route53](https://img.shields.io/badge/Route53-9400D3?style=flat-square&logo=AmazonRoute53&logoColor=black)
 <br />
-ACM, pipeline, PM2, Node mailer
+ACM, pipeline, PM2
 <br />
 
 community   <br />
