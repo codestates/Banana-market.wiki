@@ -38,11 +38,29 @@
 </details>
 
 <details><summary>양다은</summary> 
-- Position:
+- Position: Back-end
 
-- Stack:
+- Stack: Node.js, JavaScript, Express, Mysql, Sequelize, Socket.io, Nodemon, AWS(EC2, RDS, ELB, ACM, Route53, CodePipeline)
 
 - Contributions: 
+  - Common
+    - 아이디어 및 개발 방향 선정
+    - DBdiagram으로 데이터베이스 스키마 작성
+    - Gitbook으로 API 문서 작성
+    - Flowchart 작성
+
+  - Back-end
+    - Node.js, Express, JavaScript를 사용한 서버 구추
+    - socket 서버 구축 및 socket.io-client 연결
+    - Sequelize ORM 활용한 데이터베이스 모델 생성, 정의 및 연결
+    - 게시글 목록(검색, 필터, 정렬, 페이지네이션) API 작성
+    - 관리자 기능 서버(신고 유저 목록 및 정지 기능) API 작성
+    - 관리자 기능 클라이언트 API 작성
+    - 거래 참여, 퇴장 및 모집 마감 API 작성
+    - 채팅 목록 및 이전 대화 내용 불러오기 API 작성
+    - socket.io 이벤트 등록 및 게시글 별 실시간 채팅 기능 구현
+    - AWS https 서버 배포 환경 및 자동화 파이프라인 구축
+
 
 </details>
 
